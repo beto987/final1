@@ -1,0 +1,22 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<form action="" method="post" class="formulario">
+    <fieldset>
+        <legend>{% block title %}Iniciar Session{% endblock %}</legend>
+        <div class="campo">
+            <label for="username">Nombre de usuario</label>
+            <input type="text" id="username" name="username" required minlength="4" maxlength="20">
+        </div>
+        <div class="campo">
+            <label for="password">Contrasena</label>
+            <input type="password" id="password" name="password" required minlength="6" maxlength="40">
+        </div>
+        <div class="registar">
+            <input class="btn" type="submit" value="Iniciar Session"">
+        </div>
+    </fieldset>
+   
+</form>
+    
+{% endblock %}
